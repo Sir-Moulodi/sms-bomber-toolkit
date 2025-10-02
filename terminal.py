@@ -1,7 +1,6 @@
 # --- FINAL ADVANCED TERMINAL BOMBER (with Animation) ---
 # Programmer: Midas_ir
 # Telegram: @Midas_ir
-# Developed in collaboration with Google's Gemini AI
 # ------------------------------------------------------
 
 import subprocess
